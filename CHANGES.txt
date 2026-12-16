@@ -1,0 +1,7 @@
+Aethel & Form - what is included (all in this zip)
+1. Hero + top nav moved to the left            -> src/aethel.css (end of file)
+2. Gold scroll progress bar removed            -> src/AethelForm.jsx
+3. Enquiry form added to the Booking section   -> src/components/Booking.jsx
+4. 3D house tour with furniture, plants,
+   lamps, curtains, wall art, garden, car      -> src/components/HouseTour.jsx
+Run:  npm install   then   npm run dev   (http://localhost:5173)
